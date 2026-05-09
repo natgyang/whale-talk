@@ -1,4 +1,4 @@
-function translate() {
+function whaleTranslate() {
   const input = document.getElementById('phrase-input').value.toLowerCase();
   if (!input) return;
 
@@ -21,5 +21,5 @@ function translate() {
 }
 
 document.getElementById('phrase-input').addEventListener('keydown', function(e) {
-  if (e.key === 'Enter') translate();
+  if (e.key === 'Enter') whaleTranslate();
 });
