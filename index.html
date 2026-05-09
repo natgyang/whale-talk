@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whale Talk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>🐋 Whale Talk</h2>
+    <p class="subtitle">Translate any phrase into whale language!</p>
+    <label for="phrase-input">Your phrase</label>
+    <input type="text" id="phrase-input" placeholder="e.g. turpentine and turtles">
+    <button onclick="translate()">TRANSLATE TO WHALE</button>
+    <div class="result" id="result">
+      <div class="whale-emoji">🌊</div>
+      <div class="result-label">Whale Translation</div>
+      <div class="result-original" id="result-original"></div>
+      <div class="result-whale" id="result-whale"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
